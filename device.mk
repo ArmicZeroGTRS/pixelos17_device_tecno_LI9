@@ -163,7 +163,6 @@ PRODUCT_PACKAGES += \
     SettingsProviderOverlayLI9 \
     SettingsResOverlay_LI9 \
     SystemUIOverlay_LI9 \
-    Launcher3DeviceOverlay_LI9 \
     TetheringResOverlay_LI9 \
     WifiResOverlay_LI9
 
@@ -177,8 +176,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 	
 # Lineage-Specific Overlays
 PRODUCT_PACKAGES += \
-    ApertureOverlay \
-	LineageDialer
+    ApertureOverlay
 	
 # Permissions
 PRODUCT_COPY_FILES += \

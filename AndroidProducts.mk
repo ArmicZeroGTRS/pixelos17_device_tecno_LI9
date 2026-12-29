@@ -4,7 +4,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_LI9.mk
+    $(LOCAL_DIR)/custom_LI9.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_LI9-cp2a-userdebug
+    custom_LI9-cp4a-userdebug

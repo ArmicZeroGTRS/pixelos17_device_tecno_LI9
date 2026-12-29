@@ -13,11 +13,14 @@ $(call inherit-product, device/tecno/LI9/device.mk)
 # Force ADB to start without host authentication for debugging
 WITH_ADB_INSECURE := true
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Use LI9's native SenseTime Face Unlock HAL instead of ParanoidSense
+TARGET_PROVIDES_FACE_UNLOCK_HAL := true
+
+# Inherit some common PixelOS stuff.
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
 # Device identifier. This must come after all inclusions
-PRODUCT_NAME := lineage_LI9
+PRODUCT_NAME := custom_LI9
 PRODUCT_DEVICE := LI9
 PRODUCT_MANUFACTURER := TECNO
 PRODUCT_BRAND := TECNO
